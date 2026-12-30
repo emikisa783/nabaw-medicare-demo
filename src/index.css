@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #e9eef4;
+    color: #1e293b;
+  }
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Neumorphism (Soft UI) Design Tokens */
+.neu-surface {
+  background-color: #e9eef4;
+}
+
+.neu-card {
+  background: #e9eef4;
+  box-shadow: 9px 9px 18px #c8d0dc, -9px -9px 18px #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.neu-card-sm {
+  background: #e9eef4;
+  box-shadow: 5px 5px 12px #c8d0dc, -5px -5px 12px #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.neu-inset {
+  background: #e9eef4;
+  box-shadow: inset 4px 4px 9px #c7d0dc, inset -4px -4px 9px #ffffff;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.neu-btn {
+  background: #e9eef4;
+  box-shadow: 5px 5px 11px #c8d0dc, -5px -5px 11px #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  transition: all 0.18s ease;
+}
+
+.neu-btn:hover {
+  box-shadow: 7px 7px 14px #c2cbd8, -7px -7px 14px #ffffff;
+  transform: translateY(-1px);
+}
+
+.neu-btn:active {
+  box-shadow: inset 3px 3px 7px #c8d0dc, inset -3px -3px 7px #ffffff;
+  transform: translateY(0);
+}
+
+.neu-btn-primary {
+  background: linear-gradient(135deg, #059669 0%, #0f766e 100%);
+  box-shadow: 6px 6px 14px #b8c4d4, -4px -4px 12px #ffffff;
+  color: #ffffff;
+  transition: all 0.18s ease;
+}
+
+.neu-btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.neu-btn-primary:active {
+  transform: translateY(0);
+  filter: brightness(0.96);
+}
